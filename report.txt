@@ -1,0 +1,21 @@
+Word Analysis Report
+====================
+
+Total words: 77
+Unique words: 65
+Average word length: 4.95
+Longest word: informational
+Shortest word: i
+
+Top 5 Words:
+be: 3
+more: 3
+think: 2
+could: 2
+a: 2
+
+Sentiment Analysis:
+neg: 0.0
+neu: 0.646
+pos: 0.354
+compound: 0.9867
